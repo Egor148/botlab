@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои боты</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 Мои боты</h1>
+            <button onclick="logout()" class="logout-btn">Выйти</button>
+        </div>
+
+        <!-- Создание бота -->
+        <div class="create-bot">
+            <h2>Создать нового бота</h2>
+            <form id="create-bot-form">
+                <input type="text" id="bot-name" placeholder="Название бота" required>
+                <input type="text" id="bot-welcome" placeholder="Приветственное сообщение">
+
+                <label>Выберите шаблон:</label>
+                <select id="bot-template">
+                    <option value="custom">⚙️ Свой сценарий</option>
+                    <option value="stomatology">🦷 Стоматология</option>
+                    <option value="flowers">🌺 Цветочный магазин</option>
+                    <option value="beauty">💅 Салон красоты</option>
+                    <option value="lawyers">⚖️ Юридическая консультация</option>
+                </select>
+
+                <button type="submit">Создать бота</button>
+            </form>
+            <div id="create-message" class="message"></div>
+        </div>
+
+        <!-- Список ботов -->
+        <div id="bots-list">
+            <h2>Ваши боты</h2>
+            <div id="bots-container">Загрузка...</div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
